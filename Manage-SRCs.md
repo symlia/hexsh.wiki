@@ -33,3 +33,6 @@ end
 AddCSLuaFile(dir.."/sh_index.lua")
 include(dir.."/sh_index.lua")
 ```
+
+3. Look at the HexSh Interface and see if the "src_" module registered!
+4. Made a good Script!
