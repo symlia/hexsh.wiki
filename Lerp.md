@@ -1,5 +1,9 @@
 # HexSh:Lerp(from DOUBLE, to DOUBLE, time DOUBLE)
-
+```
+ - from -> the value that the lerp starts from
+ - to -> the value that that the lerps end
+ - time -> the time the lerp should have until it reaches to
+```
 
 ## Meta
 ```
