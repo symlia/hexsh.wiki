@@ -85,7 +85,7 @@ it very Simple to use if you follow theese steps:
 |______________________________
 
 2. Write in the eng.lua
-```
+
 HexSh:addLanguage("src_youraddonname", "eng", {
      ["test.phrase"] = " TestPhrase",
 })
