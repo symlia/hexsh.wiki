@@ -91,6 +91,5 @@ HexSh:addLanguage("src_youraddonname", "eng", {
 })
 
 3. Test it!
-```
 
 ```
