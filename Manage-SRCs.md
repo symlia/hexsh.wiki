@@ -69,3 +69,28 @@ Maininformations Table
   Recommended use:
     -> YOURGLOBAL = HexSh.Srcs["src_youraddonname"]
 ```
+
+Use the Language Option
+```
+The Language option is a good way to use mulitple Languages. 
+it very Simple to use if you follow theese steps:
+
+1. Create Folder & Files
+├───YOURADDONNAME
+│   └───lua
+│       └───hexsh
+│           └───src_youraddonname
+│               └───language
+│                   └───eng.lua
+|______________________________
+
+2. Write in the eng.lua
+```
+HexSh:addLanguage("src_youraddonname", "eng", {
+     ["test.phrase"] = " TestPhrase",
+})
+
+3. Test it!
+```
+
+```
