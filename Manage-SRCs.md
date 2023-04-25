@@ -49,6 +49,15 @@ ConfigTable
    -> HexSh:GetConfig("src_youraddonname")
    -> local cfg = HexSh.Config["src_youraddonname"]
 ```
+IngameConfigTable
+```
+ -> HexSh.Config.IConfig["src_youraddonname"] <-
+
+ you can reach it with:
+   -> HexSh:GetIConfig("src_youraddonname")
+   -> local cfg = HexSh.Config.IConfig["src_youraddonname"]
+```
+
 
 Maininformations Table
 ```
