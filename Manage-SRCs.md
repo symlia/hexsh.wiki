@@ -1,4 +1,4 @@
-
+## Register a Script
 Its very very Simple to create a "src" module for HexSh. you only need to follow these steps.
 
 1. Create the Correct folders!
@@ -36,3 +36,27 @@ include(dir.."/sh_index.lua")
 
 3. Look at the HexSh Interface and see if the "src_" module registered!
 4. Made a good Script!
+
+## Extended Script
+
+If the base find the scripts with the correct init, then the base add some tables!
+
+ConfigTable
+```
+ -> HexSh.Config["src_youraddonname"] <-
+
+ you can reach it with:
+   -> HexSh:GetConfig("src_youraddonname")
+   -> local cfg = HexSh.Config["src_youraddonname"]
+```
+
+Maininformations Table
+```
+- This is the Table with all informations did your script have
+  -> HexSh.Srcs["src_youraddonname"]
+  
+  You not have to use it, but its more sorted & better to code.
+  
+  Recommended use:
+    -> YOURGLOBAL = HexSh.Srcs["src_youraddonname"]
+```
